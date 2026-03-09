@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diamond Jewellers - Elegance in Every Facet. Explore our luxurious diamond jewellery collections.">
+    <title>Diamond Jewellers</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Diamond Jewellers</a>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Elegance in Every Facet</h1>
+            <p class="hero-subtitle">Discover the timeless beauty of our handcrafted diamond collections.</p>
+            <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections section">
+        <div class="container container-carousel">
+            <div class="collections-header">
+                <h2 class="section-title mb-0">Our Collections</h2>
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn" aria-label="Previous Collection">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <button class="carousel-btn next-btn" aria-label="Next Collection">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="carousel-container reveal">
+                <div class="carousel-track" id="collections-track">
+                    <!-- Card 1 -->
+                    <div class="collection-card carousel-item">
+                        <div class="card-image-wrapper">
+                            <img data-src="assets/images/category_rings.png" alt="Engagement Rings" class="lazy collection-img">
+                            <div class="lazy-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Engagement Rings</h3>
+                            <a href="#" class="link-btn">View More</a>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="collection-card carousel-item">
+                        <div class="card-image-wrapper">
+                            <img data-src="assets/images/category_necklaces.png" alt="Diamond Necklaces" class="lazy collection-img">
+                            <div class="lazy-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Necklaces</h3>
+                            <a href="#" class="link-btn">View More</a>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="collection-card carousel-item">
+                        <div class="card-image-wrapper">
+                            <img data-src="assets/images/category_earrings.png" alt="Diamond Earrings" class="lazy collection-img">
+                            <div class="lazy-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Earrings</h3>
+                            <a href="#" class="link-btn">View More</a>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="collection-card carousel-item">
+                        <div class="card-image-wrapper">
+                            <img data-src="assets/images/category_bracelets.png" alt="Diamond Bracelets" class="lazy collection-img">
+                            <div class="lazy-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Bracelets</h3>
+                            <a href="#" class="link-btn">View More</a>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="collection-card carousel-item">
+                        <div class="card-image-wrapper">
+                            <img data-src="assets/images/category_pendants.png" alt="Diamond Pendants" class="lazy collection-img">
+                            <div class="lazy-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Pendants</h3>
+                            <a href="#" class="link-btn">View More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section bg-dark">
+        <div class="container about-container">
+            <div class="about-text reveal">
+                <h2 class="section-title">The Art of Craftsmanship</h2>
+                <p>At Diamond Jewellers, we believe that every diamond tells a story. For over three decades, our master craftsmen have dedicated themselves to the art of fine jewelry making, blending traditional techniques with modern innovation.</p>
+                <p>Each piece in our collection is meticulously crafted to ensure uncompromised quality and timeless elegance. We source only the finest, conflict-free diamonds to create heirlooms that can be cherished for generations.</p>
+            </div>
+            <div class="about-image reveal">
+                <img data-src="assets/images/about_craftsmanship.png" alt="Jeweler Craftsmanship" class="lazy">
+                <div class="lazy-placeholder"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="contact section">
+        <div class="container container-sm text-center reveal">
+            <h2 class="section-title">Visit Our Store</h2>
+            <p class="contact-address">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-location"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><br>
+                Shop No. 44, Madanpur Chowk,<br>
+                Phase 3B-2, Sector 60,<br>
+                Sahibzada Ajit Singh Nagar,<br>
+                Punjab 160059
+            </p>
+            
+            <div class="map-container mt-4">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1748808.8092154898!2d74.809289675!3d31.11967509690622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fee884b3c86e7%3A0x27eb575af40b9b00!2sDiamond%20Jewellers!5e0!3m2!1sen!2sin!4v1772969290001!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h3 class="logo footer-logo">Diamond Jewellers</h3>
+            <p>&copy; 2026 Diamond Jewellers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
